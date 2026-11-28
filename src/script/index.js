@@ -1,3 +1,5 @@
+import catalog from '../db/catalog.json' with { type: 'json' };
+
 document.addEventListener('DOMContentLoaded', () => {
   const heroPopup = document.querySelector('.hero__popup');
   const heroPopupClose = heroPopup.querySelector('button');
@@ -60,38 +62,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  let houses = [];
-
-  async function loadHouses() {
-    try {
-      const response = await fetch('./src/db/catalog.json');
-
-      if (!response.ok) {
-        throw new Error(`Ошибка загрузки: ${response.status}`);
-      }
-
-      houses = await response.json();
-
-      document.querySelectorAll('.open-modal').forEach((button) => {
-        button.addEventListener('click', () => {
-          const id = button.dataset.info;
-
-          fillModal(id);
-        });
-      });
-
-      const closeModal = modal.querySelector('.modal-close');
-      const openForm = modal.querySelector('.open-form');
-
-      closeModal.addEventListener('click', () => {
-        modal.classList.remove('modal--active');
-        document.querySelector('.overlay').removeAttribute('style');
-        document.body.removeAttribute('style');
-      });
-    } catch (error) {
-      console.error('Не удалось загрузить дома:', error);
-    }
-  }
+  let houses = catalog;
 
   const modal = document.querySelector('.modal');
 
@@ -224,5 +195,19 @@ document.addEventListener('DOMContentLoaded', () => {
     updateSliders();
   }
 
-  loadHouses();
+  document.querySelectorAll('.open-modal').forEach((button) => {
+    button.addEventListener('click', () => {
+      const id = button.dataset.info;
+
+      fillModal(id);
+    });
+  });
+
+  const closeModal = modal.querySelector('.modal-close');
+
+  closeModal.addEventListener('click', () => {
+    modal.classList.remove('modal--active');
+    document.querySelector('.overlay').removeAttribute('style');
+    document.body.removeAttribute('style');
+  });
 });

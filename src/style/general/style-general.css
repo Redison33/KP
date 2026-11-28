@@ -12,7 +12,7 @@
 }
 @font-face {
   font-family: "Manrope";
-  src: local("Manrope-SemiBold"), local("Manrope SemiBold"), url("../../assets/fonts/Manrope-SemiBold.woff2") format("woff2");
+  src: local("Manrope-Semibold"), local("Manrope Semibold"), url("../../assets/fonts/Manrope-Semibold.woff2") format("woff2");
   font-weight: 600;
   font-style: normal;
 }
