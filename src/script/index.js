@@ -1,4 +1,4 @@
-import catalog from '../db/catalog.json' with { type: 'json' };
+import catalog from '../db/catalog.JSON' with { type: 'json' };
 
 document.addEventListener('DOMContentLoaded', () => {
   const heroPopup = document.querySelector('.hero__popup');
