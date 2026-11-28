@@ -1,0 +1,198 @@
+[
+  {
+    "id": "101",
+    "name": "Дом 101 кв.м",
+    "price": "9 999 999",
+    "imgs": [
+      "./src/assets/img/catalog/catalog_101_1.webp",
+      "./src/assets/img/catalog/catalog_101_2.webp",
+      "./src/assets/img/catalog/catalog_101_3.webp",
+      "./src/assets/img/catalog/catalog_101_4.webp"
+    ],
+    "info": {
+      "square": "101 кв. м",
+      "room": "3 комнаты",
+      "bathroom": "1 санузел"
+    },
+    "description": "Крутое описание, которого нет",
+    "plan": [
+      { "name": "Спальня", "square": "11.97 кв.м" },
+      { "name": "Спальня", "square": "13.23 кв.м" },
+      { "name": "Спальня", "square": "13.23 кв.м" },
+      { "name": "Кухня-Гостинная", "square": "32.54 кв.м" },
+      { "name": "С/У", "square": "6.25 кв.м" },
+      { "name": "Холл", "square": "3.69 кв.м" },
+      { "name": "Тех. помещение", "square": "6.25 кв.м" },
+      { "name": "Тамбур", "square": "3.69 кв.м" }
+    ],
+    "planImg": ["./src/assets/img/catalog/catalog_101_plan.webp"],
+    "plus": [
+      {
+        "name": "Семейная ипотека",
+        "description": "Льготная программа для семей, позволяющая приобрести дом с участком на выгодных условиях.",
+        "flag": true
+      },
+      {
+        "name": "Эскроу-счета",
+        "description": "Безопасный способ расчёта, при котором деньги хранятся на специальном счёте до выполнения условий сделки.",
+        "flag": true
+      },
+      {
+        "name": "Рассрочка",
+        "description": "Возможность оплачивать стоимость дома и участка частями по согласованному графику.",
+        "flag": true
+      },
+      {
+        "name": "Материнский капитал",
+        "description": "Материнский капитал можно использовать для оплаты части стоимости дома и земельного участка.",
+        "flag": true
+      },
+      {
+        "name": "Наличный расчёт",
+        "description": "Покупка дома с участком за собственные средства без оформления кредитных программ.",
+        "flag": true
+      },
+      {
+        "name": "Сельская ипотека",
+        "description": "Ипотечная программа с пониженной ставкой для покупки или строительства жилья в сельской местности.",
+        "flag": false
+      }
+    ]
+  },
+  {
+    "id": "104.5",
+    "name": "Дом 104.5 кв.м",
+    "price": "9 999 999",
+    "imgs": [
+      "./src/assets/img/catalog/catalog_104.5_1.webp",
+      "./src/assets/img/catalog/catalog_104.5_2.webp",
+      "./src/assets/img/catalog/catalog_104.5_3.webp",
+      "./src/assets/img/catalog/catalog_104.5_4.webp"
+    ],
+    "info": {
+      "square": "104.5 кв. м",
+      "room": "3 комнаты",
+      "bathroom": "2 санузел"
+    },
+    "description": "Крутое описание, которого нет",
+    "plan": [{ "name": "Надо заполнить", "square": "-" }],
+    "planImg": ["./src/assets/img/catalog/catalog_104.5_plan.webp"],
+    "plus": [
+      {
+        "name": "Семейная ипотека",
+        "description": "Льготная программа для семей, позволяющая приобрести дом с участком на выгодных условиях.",
+        "flag": true
+      }
+    ]
+  },
+  {
+    "id": "119.83",
+    "name": "Дом 119.83 кв.м",
+    "price": "9 999 999",
+    "imgs": [
+      "./src/assets/img/catalog/catalog_119.83_1.webp",
+      "./src/assets/img/catalog/catalog_119.83_2.webp",
+      "./src/assets/img/catalog/catalog_119.83_3.webp",
+      "./src/assets/img/catalog/catalog_119.83_4.webp"
+    ],
+    "info": {
+      "square": "119.83 кв. м",
+      "room": "4 комнаты",
+      "bathroom": "2 санузел"
+    },
+    "description": "Крутое описание, которого нет",
+    "plan": [{ "name": "Надо заполнить", "square": "-" }],
+    "planImg": [
+      "./src/assets/img/catalog/catalog_119.83_plan_1.webp",
+      "./src/assets/img/catalog/catalog_119.83_plan_2.webp"
+    ],
+    "plus": [
+      {
+        "name": "Семейная ипотека",
+        "description": "Льготная программа для семей, позволяющая приобрести дом с участком на выгодных условиях.",
+        "flag": true
+      }
+    ]
+  },
+  {
+    "id": "121.5",
+    "name": "Дом 121.5 кв.м",
+    "price": "9 999 999",
+    "imgs": [
+      "./src/assets/img/catalog/catalog_121.5_1.webp",
+      "./src/assets/img/catalog/catalog_121.5_2.webp",
+      "./src/assets/img/catalog/catalog_121.5_3.webp",
+      "./src/assets/img/catalog/catalog_121.5_4.webp"
+    ],
+    "info": {
+      "square": "121.5 кв. м",
+      "room": "3 комнаты",
+      "bathroom": "2 санузел"
+    },
+    "description": "Крутое описание, которого нет",
+    "plan": [{ "name": "Надо заполнить", "square": "-" }],
+    "planImg": ["./src/assets/img/catalog/catalog_121.5_plan.webp"],
+    "plus": [
+      {
+        "name": "Семейная ипотека",
+        "description": "Льготная программа для семей, позволяющая приобрести дом с участком на выгодных условиях.",
+        "flag": true
+      }
+    ]
+  },
+  {
+    "id": "121",
+    "name": "Дом 121 кв.м",
+    "price": "9 999 999",
+    "imgs": [
+      "./src/assets/img/catalog/catalog_121_1.webp",
+      "./src/assets/img/catalog/catalog_121_2.webp",
+      "./src/assets/img/catalog/catalog_121_3.webp",
+      "./src/assets/img/catalog/catalog_121_4.webp"
+    ],
+    "info": {
+      "square": "121.5 кв. м",
+      "room": "4 комнаты",
+      "bathroom": "3 санузел"
+    },
+    "description": "Крутое описание, которого нет",
+    "plan": [{ "name": "Надо заполнить", "square": "-" }],
+    "planImg": [
+      "./src/assets/img/catalog/catalog_121_plan_1.webp",
+      "./src/assets/img/catalog/catalog_121_plan_2.webp"
+    ],
+    "plus": [
+      {
+        "name": "Семейная ипотека",
+        "description": "Льготная программа для семей, позволяющая приобрести дом с участком на выгодных условиях.",
+        "flag": true
+      }
+    ]
+  },
+  {
+    "id": "122.53",
+    "name": "Дом 122.53 кв.м",
+    "price": "9 999 999",
+    "imgs": [
+      "./src/assets/img/catalog/catalog_122.53_1.webp",
+      "./src/assets/img/catalog/catalog_122.53_2.webp",
+      "./src/assets/img/catalog/catalog_122.53_3.webp",
+      "./src/assets/img/catalog/catalog_122.53_4.webp"
+    ],
+    "info": {
+      "square": "122.53 кв. м",
+      "room": "3 комнаты",
+      "bathroom": "2 санузел"
+    },
+    "description": "Крутое описание, которого нет",
+    "plan": [{ "name": "Надо заполнить", "square": "-" }],
+    "planImg": ["./src/assets/img/catalog/catalog_122.53_plan.webp"],
+    "plus": [
+      {
+        "name": "Семейная ипотека",
+        "description": "Льготная программа для семей, позволяющая приобрести дом с участком на выгодных условиях.",
+        "flag": true
+      }
+    ]
+  }
+]

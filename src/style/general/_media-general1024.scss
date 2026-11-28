@@ -1,0 +1,275 @@
+@media (max-width: 1660px) {
+  .header {
+    &__container {
+      gap: 20px;
+
+      .header__logo {
+        img {
+          width: 216px;
+        }
+      }
+
+      .nav {
+        &__list {
+          display: flex;
+          gap: 18px;
+
+          .list__item {
+            a {
+            }
+          }
+        }
+      }
+
+      .header__links {
+        li {
+          a {
+            width: 58px;
+            height: 58px;
+          }
+        }
+      }
+    }
+  }
+
+  .footer {
+    .footer__decor {
+    }
+    .footer__container {
+      padding-top: 80px;
+      padding-bottom: 40px;
+      .footer__wrap {
+        &-top {
+          margin-bottom: 50px;
+          gap: 50px;
+
+          .footer__block {
+            img {
+              margin-bottom: 32px;
+            }
+
+            p {
+            }
+
+            button {
+            }
+
+            ul {
+              li {
+              }
+            }
+
+            .footer__info {
+              p {
+              }
+            }
+
+            .footer__text {
+            }
+
+            .footer__links {
+              li {
+                a {
+                }
+              }
+            }
+
+            &:nth-child(1) {
+            }
+
+            &:nth-child(2) {
+            }
+
+            &:nth-child(3) {
+            }
+
+            &:nth-child(4) {
+            }
+          }
+        }
+
+        &-bottom {
+          .footer__block {
+            ul {
+              li {
+                a {
+                }
+              }
+            }
+
+            p {
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 1400px) {
+  .header {
+    &__container {
+      .header__logo {
+        img {
+        }
+      }
+
+      .nav {
+        display: none;
+      }
+
+      .header__links {
+        li {
+          a {
+            width: 58px;
+            height: 58px;
+          }
+        }
+      }
+    }
+  }
+
+  .footer {
+    .footer__decor {
+    }
+    .footer__container {
+      padding-top: 80px;
+      padding-bottom: 40px;
+      .footer__wrap {
+        &-top {
+          margin-bottom: 50px;
+          gap: 50px;
+          flex-wrap: wrap;
+
+          .footer__block {
+            img {
+              margin-bottom: 32px;
+            }
+
+            p {
+            }
+
+            button {
+            }
+
+            ul {
+              li {
+              }
+            }
+
+            .footer__info {
+              p {
+              }
+            }
+
+            .footer__text {
+            }
+
+            .footer__links {
+              li {
+                a {
+                }
+              }
+            }
+
+            &:nth-child(1) {
+              order: 1;
+              max-width: unset;
+              width: calc(50% - 25px);
+            }
+
+            &:nth-child(2) {
+              order: 3;
+              max-width: unset;
+              width: calc(50% - 25px);
+            }
+
+            &:nth-child(3) {
+              order: 4;
+              max-width: unset;
+              width: calc(50% - 25px);
+            }
+
+            &:nth-child(4) {
+              order: 2;
+              max-width: unset;
+              width: calc(50% - 25px);
+            }
+          }
+        }
+
+        &-bottom {
+          .footer__block {
+            flex-direction: column;
+            gap: 20px;
+            ul {
+              li {
+                a {
+                }
+              }
+            }
+
+            p {
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .modal {
+    width: 100%;
+    max-width: 768px;
+    height: unset;
+    max-height: 100vh;
+    border-radius: 40px;
+
+    .modal__container {
+      max-height: calc(100vh - 120px);
+      overflow-y: auto;
+      flex-direction: column;
+      position: relative;
+      display: flex;
+      gap: 20px;
+
+      .modal__gallery {
+        min-width: unset;
+        max-width: 100%;
+
+        .swiper__slider {
+          margin-bottom: 10px;
+
+          .swiper-slide {
+            width: unset;
+            height: 600px;
+          }
+        }
+
+        .swiper__gallery {
+        }
+      }
+
+      .modal__content {
+        height: unset;
+        overflow-y: unset;
+      }
+
+      .modal-close {
+        @include secondary-button;
+        position: sticky;
+        width: 100%;
+        top: unset;
+        right: unset;
+        bottom: 0;
+
+        svg {
+          display: none;
+        }
+      }
+    }
+
+    &--active {
+      display: block;
+    }
+  }
+}

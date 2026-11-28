@@ -1,0 +1,156 @@
+@media (max-width: 1000px) {
+  .hero {
+    padding-top: 16px;
+    padding-bottom: 32px;
+    &__container {
+      .hero__banner {
+        height: 580px;
+        padding: 40px 10px;
+        margin-bottom: 64px;
+        background-position: bottom center;
+
+        .hero__tag {
+        }
+
+        h2 {
+          text-align: center;
+        }
+
+        p {
+          text-align: center;
+        }
+
+        a {
+          width: 100%;
+        }
+
+        .hero__links {
+          gap: 8px;
+
+          li {
+            a {
+              display: block;
+              font-size: var(--fz-caption-sm);
+              font-weight: $weight-regular;
+
+              img {
+                width: 34px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .catalog {
+    &__container {
+      .catalog__footer {
+        padding: 0;
+        padding-top: 32px;
+
+        .catalog__form {
+          input:not(input[type='checkbox']) {
+            width: 100%;
+          }
+
+          .checkbox-wrap {
+            margin: 0;
+          }
+        }
+      }
+    }
+  }
+
+  .plan {
+    &__container {
+      .plan__header {
+        margin: 0 20px;
+        margin-bottom: 32px;
+      }
+
+      .plan__content {
+        gap: 32px;
+
+        .plan__tabs {
+          display: none;
+        }
+
+        .plan__map {
+          img {
+            height: 260px;
+          }
+
+          .popup {
+            width: 100%;
+            button {
+              text-wrap: nowrap;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .plus {
+    &__container {
+      .plus__footer {
+        order: 1;
+        gap: 12px;
+        display: flex;
+        flex-direction: column;
+
+        .plus__form {
+          input:not(input[type='checkbox']) {
+            width: 100%;
+            margin: 0;
+          }
+        }
+      }
+    }
+  }
+
+  .steps {
+    padding-bottom: 0;
+    &__container {
+      .steps__content {
+        ol {
+          .step {
+            .time {
+              text-wrap: nowrap;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .important {
+    overflow: hidden;
+    padding-top: 60px;
+    padding-bottom: 40px;
+
+    &__container {
+      position: relative;
+
+      h1 {
+        align-items: center;
+        .line {
+          text-align: center;
+        }
+      }
+
+      .important__decor-1 {
+        width: 33px;
+        top: -15px;
+        right: calc(50% - 160px);
+      }
+
+      .important__decor-2 {
+        width: 40px;
+        left: calc(50% - 160px);
+        bottom: 0px;
+      }
+    }
+  }
+}

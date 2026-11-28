@@ -1,0 +1,1385 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ДЛЯ СВОИХ</title>
+    <link rel="stylesheet" href="./src/style/reset.css" />
+    <link rel="stylesheet" href="./src/libs/fancybox.css" />
+    <link rel="stylesheet" href="./src/libs/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./src/style/general/style-general.css" />
+    <link rel="stylesheet" href="./src/style/index/style-index.css" />
+    <script defer src="./src/libs/fancybox.umd.js"></script>
+    <script defer src="./src/libs/swiper-bundle.min.js"></script>
+    <script defer src="./src/script/main.js"></script>
+    <script defer src="./src/script/index.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__container container">
+        <a href="" class="header__logo">
+          <img src="./src/assets/img/header_logo.svg" alt="" />
+        </a>
+
+        <nav class="header__nav nav">
+          <ul class="nav__list list">
+            <li class="list__item"><a href="#catalog">Каталог домов</a></li>
+            <li class="list__item"><a href="#plan">О посёлке</a></li>
+            <li class="list__item"><a href="#plus">Способы оплаты</a></li>
+            <li class="list__item"><a href="">Егор100Pro</a></li>
+          </ul>
+        </nav>
+
+        <ul class="header__links">
+          <li>
+            <a href="">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <g clip-path="url(#clip0_630_542)">
+                  <path d="M0 0H24V24H0V0Z" fill="white" />
+                  <path
+                    d="M12.5189 9.00551C11.4441 9.45261 9.29614 10.3778 6.07491 11.7812C5.55188 11.9893 5.27788 12.1927 5.25291 12.3916C5.21072 12.7279 5.63188 12.8604 6.20536 13.0407L6.21698 13.0444C6.29149 13.0677 6.36817 13.0921 6.44701 13.1175C7.0112 13.3009 7.7701 13.5156 8.16465 13.5241C8.52252 13.5318 8.92194 13.3843 9.36291 13.0814C12.3726 11.0498 13.9262 10.0229 14.0238 10.0008C14.0926 9.98516 14.1879 9.96551 14.2525 10.0229C14.3172 10.0804 14.3108 10.1892 14.3039 10.2183C14.2622 10.3962 12.6092 11.9329 11.7538 12.7282L11.7467 12.7348C11.4837 12.9793 11.2976 13.1524 11.2592 13.1922C11.1727 13.2822 11.0843 13.3673 10.9995 13.4491C10.4754 13.9544 10.0823 14.3332 11.0213 14.952C11.4712 15.2485 11.8316 15.4939 12.1908 15.7386L12.1938 15.7405C12.5871 16.0084 12.9796 16.2757 13.4872 16.6084C13.6165 16.6932 13.7401 16.7813 13.8604 16.8671C14.3182 17.1934 14.7295 17.4866 15.2377 17.4399C15.5329 17.4127 15.8379 17.1351 15.9928 16.307C16.3588 14.3502 17.0784 10.1101 17.2447 8.36284C17.2592 8.20974 17.2409 8.01387 17.2262 7.92784C17.2115 7.8419 17.1807 7.71929 17.0689 7.62861C16.9366 7.52119 16.7322 7.49855 16.6408 7.5001C16.2252 7.50745 15.5875 7.72916 12.5189 9.00551Z"
+                    fill="#100E09"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_630_542">
+                    <rect width="24" height="24" rx="12" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <g clip-path="url(#clip0_630_546)">
+                  <mask
+                    id="mask0_630_546"
+                    style="mask-type: luminance"
+                    maskUnits="userSpaceOnUse"
+                    x="0"
+                    y="0"
+                    width="24"
+                    height="25"
+                  >
+                    <path
+                      d="M23.7617 2.67029e-05H0.117554V24.1194H23.7617V2.67029e-05Z"
+                      fill="white"
+                    />
+                  </mask>
+                  <g mask="url(#mask0_630_546)">
+                    <path
+                      d="M1.77961 1.69549C0.117554 3.39095 0.117554 6.11975 0.117554 11.5773V12.5421C0.117554 17.9997 0.117554 20.7285 1.77961 22.424C3.44166 24.1194 6.11669 24.1194 11.4667 24.1194H12.4125C17.7626 24.1194 20.4376 24.1194 22.0997 22.424C23.7617 20.7285 23.7617 17.9997 23.7617 12.5421V11.5773C23.7617 6.11975 23.7617 3.39095 22.0997 1.69549C20.4376 2.67029e-05 17.7626 2.67029e-05 12.4125 2.67029e-05H11.4667C6.11669 2.67029e-05 3.44166 2.67029e-05 1.77961 1.69549ZM4.10755 7.3364C4.23561 13.6074 7.30933 17.3761 12.6982 17.3761H13.0037V13.7883C14.9839 13.9893 16.4812 15.4666 17.0822 17.3761H19.8802C19.1117 14.522 17.092 12.9441 15.831 12.3412C17.092 11.5975 18.8654 9.78852 19.289 7.3364H16.7472C16.1955 9.32625 14.5603 11.1352 13.0037 11.306V7.3364H10.4618V14.2908C8.88559 13.8888 6.89558 11.9392 6.80691 7.3364H4.10755Z"
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      fill="white"
+                    />
+                  </g>
+                </g>
+                <defs>
+                  <clipPath id="clip0_630_546">
+                    <rect width="24" height="24" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <g clip-path="url(#clip0_630_553)">
+                  <path
+                    d="M11.9874 3.72435C11.9874 3.72435 19.5055 3.72437 21.3702 4.22825C21.8776 4.35754 22.3418 4.61987 22.714 4.98802C23.0862 5.35616 23.3535 5.81713 23.4884 6.32298C24.0004 8.14303 24.0001 11.9831 24.0001 11.9831C24.0001 12.0195 23.9978 15.8564 23.4874 17.6853C23.3475 18.1883 23.0783 18.6461 22.7072 19.0134C22.3361 19.3806 21.8756 19.6453 21.3712 19.78C19.5051 20.2759 11.9874 20.2761 11.9874 20.2761C11.9705 20.2761 4.48421 20.2752 2.63 19.779C2.12595 19.6399 1.66537 19.3747 1.29211 19.0085C0.918833 18.6422 0.644858 18.1867 0.496216 17.6853C0.00257042 15.8564 0.000133189 12.0195 0.00012207 11.9831C0.00012207 11.9831 8.0924e-05 8.14304 0.495239 6.32298C0.638944 5.81881 0.91109 5.36008 1.28528 4.9929C1.65946 4.62575 2.12323 4.36239 2.63 4.22825C4.48424 3.72487 11.9705 3.72435 11.9874 3.72435ZM9.51868 15.5173L15.7247 12.0007L9.51868 8.48314V15.5173Z"
+                    fill="white"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_630_553">
+                    <rect width="24" height="24" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+            </a>
+          </li>
+        </ul>
+
+        <button class="secondary-button open-form">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            viewBox="0 0 16 16"
+            fill="none"
+          >
+            <path
+              d="M14.6467 12.2207C14.6467 12.4607 14.5934 12.7073 14.48 12.9473C14.3667 13.1873 14.22 13.414 14.0267 13.6273C13.7 13.9873 13.34 14.2473 12.9334 14.414C12.5334 14.5807 12.1 14.6673 11.6334 14.6673C10.9534 14.6673 10.2267 14.5073 9.46004 14.1807C8.69337 13.854 7.92671 13.414 7.16671 12.8607C6.40004 12.3007 5.67337 11.6807 4.98004 10.994C4.29337 10.3007 3.67337 9.57398 3.12004 8.81398C2.57337 8.05398 2.13337 7.29398 1.81337 6.54065C1.49337 5.78065 1.33337 5.05398 1.33337 4.36065C1.33337 3.90732 1.41337 3.47398 1.57337 3.07398C1.73337 2.66732 1.98671 2.29398 2.34004 1.96065C2.76671 1.54065 3.23337 1.33398 3.72671 1.33398C3.91337 1.33398 4.10004 1.37398 4.26671 1.45398C4.44004 1.53398 4.59337 1.65398 4.71337 1.82732L6.26004 4.00732C6.38004 4.17398 6.46671 4.32732 6.52671 4.47398C6.58671 4.61398 6.62004 4.75398 6.62004 4.88065C6.62004 5.04065 6.57337 5.20065 6.48004 5.35398C6.39337 5.50732 6.26671 5.66732 6.10671 5.82732L5.60004 6.35398C5.52671 6.42732 5.49337 6.51398 5.49337 6.62065C5.49337 6.67398 5.50004 6.72065 5.51337 6.77398C5.53337 6.82732 5.55337 6.86732 5.56671 6.90732C5.68671 7.12732 5.89337 7.41398 6.18671 7.76065C6.48671 8.10732 6.80671 8.46065 7.15337 8.81398C7.51337 9.16732 7.86004 9.49398 8.21337 9.79398C8.56004 10.0873 8.84671 10.2873 9.07337 10.4073C9.10671 10.4207 9.14671 10.4406 9.19337 10.4607C9.24671 10.4806 9.30004 10.4873 9.36004 10.4873C9.47337 10.4873 9.56004 10.4473 9.63337 10.374L10.14 9.87398C10.3067 9.70732 10.4667 9.58065 10.62 9.50065C10.7734 9.40732 10.9267 9.36065 11.0934 9.36065C11.22 9.36065 11.3534 9.38732 11.5 9.44732C11.6467 9.50732 11.8 9.59398 11.9667 9.70732L14.1734 11.274C14.3467 11.394 14.4667 11.534 14.54 11.7007C14.6067 11.8673 14.6467 12.034 14.6467 12.2207Z"
+              fill="white"
+            />
+          </svg>
+          Заказать звонок
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero__container container">
+          <div class="hero__banner">
+            <span class="hero__tag"> Коттеджный посёлок в 20 км от Владимира </span>
+
+            <h2>Готовые дома, участки и строительство под ключ в жилом районе «Для Своих»</h2>
+
+            <p class="subtitle">
+              Поможем выбрать участок и проект дома, рассчитать стоимость и подходящий способ
+              покупки.
+            </p>
+
+            <a href="#catalog" class="primary-button">Каталог домов</a>
+
+            <ul class="hero__links">
+              <li>
+                <a href="#plus"><img src="./src/assets/img/hero_link.webp" alt="" /></a>
+              </li>
+              <li><a href="">Ипотека</a></li>
+              <li><span></span></li>
+              <li><a href="">Эскроу-счета</a></li>
+              <li><span></span></li>
+              <li><a href="">Гарантии</a></li>
+            </ul>
+
+            <aside class="hero__popup">
+              <video muted autoplay>
+                <source src="./src/assets/video/видео_compross.mp4" type="video/mp4" />
+              </video>
+
+              <button>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                >
+                  <rect width="24" height="24" rx="12" fill="white" />
+                  <path
+                    d="M12 2C6.49 2 2 6.49 2 12C2 17.51 6.49 22 12 22C17.51 22 22 17.51 22 12C22 6.49 17.51 2 12 2ZM15.36 14.3C15.65 14.59 15.65 15.07 15.36 15.36C15.21 15.51 15.02 15.58 14.83 15.58C14.64 15.58 14.45 15.51 14.3 15.36L12 13.06L9.7 15.36C9.55 15.51 9.36 15.58 9.17 15.58C8.98 15.58 8.79 15.51 8.64 15.36C8.35 15.07 8.35 14.59 8.64 14.3L10.94 12L8.64 9.7C8.35 9.41 8.35 8.93 8.64 8.64C8.93 8.35 9.41 8.35 9.7 8.64L12 10.94L14.3 8.64C14.59 8.35 15.07 8.35 15.36 8.64C15.65 8.93 15.65 9.41 15.36 9.7L13.06 12L15.36 14.3Z"
+                    fill="#565656"
+                  />
+                </svg>
+              </button>
+
+              <div class="hero__popup-content">
+                <p>Рассказываю о строительстве и не только...</p>
+
+                <a href="">Перейти</a>
+              </div>
+            </aside>
+          </div>
+
+          <div class="hero__cards">
+            <article class="card">
+              <div class="card__header">
+                <h4>Ипотека <br />и маткапитал</h4>
+
+                <div class="card__icon">
+                  <img src="./src/assets/img/hero_card_1.svg" alt="" />
+                </div>
+              </div>
+
+              <p>
+                Поможем подобрать удобный способ покупки дома или участка с использованием ипотеки,
+                материнского капитала и других услуг.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card__header">
+                <h4>До 10 лет <br />гарантии</h4>
+
+                <div class="card__icon">
+                  <img src="./src/assets/img/hero_card_2.svg" alt="" />
+                </div>
+              </div>
+
+              <p>
+                Предоставляем гарантию на строительство дома до 10 лет и отвечаем за качество
+                выполненных работ.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card__header">
+                <h4>Фиксированная цена и сроки</h4>
+
+                <div class="card__icon">
+                  <img src="./src/assets/img/hero_card_3.svg" alt="" />
+                </div>
+              </div>
+
+              <p>
+                Стоимость строительства и сроки фиксируются заранее, без неожиданных доплат в
+                процессе работ.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card__header">
+                <h4>20 км до Владимира</h4>
+
+                <div class="card__icon">
+                  <img src="./src/assets/img/hero_card_4.svg" alt="" />
+                </div>
+              </div>
+
+              <p>
+                Жилой район расположен всего в 20 км от Владимира: удобный путь до города и комфорт
+                загородной жизни.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="catalog" class="catalog">
+        <div class="catalog__container container">
+          <div class="catalog__header">
+            <h3>Выберите дом для своей семьи</h3>
+            <p>
+              Выберите проект дома для строительства в коттеджном посёлке «Для Своих». В каталоге
+              представлены современные дома для семей разного состава с продуманными планировками и
+              комфортом загородной жизни рядом с Владимиром.
+            </p>
+          </div>
+
+          <div class="catalog__content">
+            <article class="catalog__card card">
+              <img class="card__img" src="./src/assets/img/catalog/catalog_101_1.webp" alt="" />
+
+              <div class="card__content">
+                <h4>Дом 101 кв.м</h4>
+
+                <ul>
+                  <li>
+                    <img src="./src/assets/img/catalog_card_info_1.svg" alt="" />
+
+                    101 кв. м
+                  </li>
+
+                  <li>
+                    <img src="./src/assets/img/catalog_card_info_2.svg" alt="" />
+
+                    3 комнаты
+                  </li>
+
+                  <li>
+                    <img src="./src/assets/img/catalog_card_info_3.svg" alt="" />
+
+                    1 санузел
+                  </li>
+                </ul>
+
+                <div class="card__wrap">
+                  <button class="primary-button open-modal" data-info="101">Подробнее</button>
+
+                  <p>от 9 999 999 руб.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="catalog__card card">
+              <img class="card__img" src="./src/assets/img/catalog/catalog_104.5_1.webp" alt="" />
+
+              <div class="card__content">
+                <h4>Дом 104.5 кв.м</h4>
+
+                <ul>
+                  <li>
+                    <img src="./src/assets/img/catalog_card_info_1.svg" alt="" />
+
+                    104.5 кв. м
+                  </li>
+
+                  <li>
+                    <img src="./src/assets/img/catalog_card_info_2.svg" alt="" />
+
+                    3 комнаты
+                  </li>
+
+                  <li>
+                    <img src="./src/assets/img/catalog_card_info_3.svg" alt="" />
+
+                    2 санузел
+                  </li>
+                </ul>
+
+                <div class="card__wrap">
+                  <button class="primary-button open-modal" data-info="104.5">Подробнее</button>
+
+                  <p>от 9 999 999 руб.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="catalog__card card">
+              <img class="card__img" src="./src/assets/img/catalog/catalog_119.83_1.webp" alt="" />
+
+              <div class="card__content">
+                <h4>Дом двухэтажный 119.83 кв.м</h4>
+
+                <ul>
+                  <li>
+                    <img src="./src/assets/img/catalog_card_info_1.svg" alt="" />
+
+                    119.83 кв. м
+                  </li>
+
+                  <li>
+                    <img src="./src/assets/img/catalog_card_info_2.svg" alt="" />
+
+                    4 комнаты
+                  </li>
+
+                  <li>
+                    <img src="./src/assets/img/catalog_card_info_3.svg" alt="" />
+
+                    2 санузел
+                  </li>
+                </ul>
+
+                <div class="card__wrap">
+                  <button class="primary-button open-modal" data-info="119.83">Подробнее</button>
+
+                  <p>от 9 999 999 руб.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="catalog__card card">
+              <img class="card__img" src="./src/assets/img/catalog/catalog_121.5_1.webp" alt="" />
+
+              <div class="card__content">
+                <h4>Дом 121.5 кв.м</h4>
+
+                <ul>
+                  <li>
+                    <img src="./src/assets/img/catalog_card_info_1.svg" alt="" />
+
+                    121.5 кв. м
+                  </li>
+
+                  <li>
+                    <img src="./src/assets/img/catalog_card_info_2.svg" alt="" />
+
+                    3 комнаты
+                  </li>
+
+                  <li>
+                    <img src="./src/assets/img/catalog_card_info_3.svg" alt="" />
+
+                    2 санузел
+                  </li>
+                </ul>
+
+                <div class="card__wrap">
+                  <button class="primary-button open-modal" data-info="121.5">Подробнее</button>
+
+                  <p>от 9 999 999 руб.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="catalog__card card">
+              <img class="card__img" src="./src/assets/img/catalog/catalog_121_1.webp" alt="" />
+
+              <div class="card__content">
+                <h4>Дом двухэтажный 121 кв.м</h4>
+
+                <ul>
+                  <li>
+                    <img src="./src/assets/img/catalog_card_info_1.svg" alt="" />
+
+                    121 кв. м
+                  </li>
+
+                  <li>
+                    <img src="./src/assets/img/catalog_card_info_2.svg" alt="" />
+
+                    4 комнаты
+                  </li>
+
+                  <li>
+                    <img src="./src/assets/img/catalog_card_info_3.svg" alt="" />
+
+                    3 санузел
+                  </li>
+                </ul>
+
+                <div class="card__wrap">
+                  <button class="primary-button open-modal" data-info="121">Подробнее</button>
+
+                  <p>от 9 999 999 руб.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="catalog__card card">
+              <img class="card__img" src="./src/assets/img/catalog/catalog_122.53_1.webp" alt="" />
+
+              <div class="card__content">
+                <h4>Дом 122.53 кв.м</h4>
+
+                <ul>
+                  <li>
+                    <img src="./src/assets/img/catalog_card_info_1.svg" alt="" />
+
+                    122.53 кв. м
+                  </li>
+
+                  <li>
+                    <img src="./src/assets/img/catalog_card_info_2.svg" alt="" />
+
+                    3 комнаты
+                  </li>
+
+                  <li>
+                    <img src="./src/assets/img/catalog_card_info_3.svg" alt="" />
+
+                    2 санузел
+                  </li>
+                </ul>
+
+                <div class="card__wrap">
+                  <button class="primary-button open-modal" data-info="122.53">Подробнее</button>
+
+                  <p>от 9 999 999 руб.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="catalog__footer">
+            <div class="catalog__info">
+              <article class="card">
+                <div class="card__content">
+                  <h4>150 тысяч кв. м</h4>
+
+                  <p>построенных и реализованных желаний клиентов</p>
+                </div>
+
+                <img src="./src/assets/img/catalog_info_1.svg" alt="" />
+              </article>
+
+              <article class="card">
+                <div class="card__content">
+                  <h4>Более 16 лет</h4>
+
+                  <p>опыта в строительстве домов и посёлков</p>
+                </div>
+
+                <img src="./src/assets/img/catalog_info_2.svg" alt="" />
+              </article>
+
+              <article class="card">
+                <div class="card__content">
+                  <h4>От 1 месяца</h4>
+
+                  <p>от заливки фундамента до выдачи ключей хозяевам дома</p>
+                </div>
+
+                <img src="./src/assets/img/catalog_info_3.svg" alt="" />
+              </article>
+
+              <article class="card">
+                <div class="card__content">
+                  <h4>Более 120 человек</h4>
+
+                  <p>вот сколько человек работают над строительством вашего дома</p>
+                </div>
+
+                <img src="./src/assets/img/catalog_info_4.svg" alt="" />
+              </article>
+            </div>
+
+            <form class="catalog__form">
+              <input type="text" />
+
+              <input type="tel" />
+
+              <button class="primary-button">Заказать звонок</button>
+
+              <div class="checkbox-wrap">
+                <label class="checkbox">
+                  <input type="checkbox" />
+                  <span class="checkmark"></span>
+                </label>
+
+                <p>
+                  Я принимаю условия пользовательского соглашения и даю согласие на обработку
+                  персональных данных, и с публичной офертой.
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section id="plan" class="plan">
+        <div class="plan__container container">
+          <div class="plan__header">
+            <h3>Дом с участком можно приобрести в ипотеку</h3>
+            <p>
+              Поможем подобрать подходящий способ покупки и рассчитать ежемесячный платёж на
+              выбранный дом с участком.
+            </p>
+          </div>
+
+          <div class="plan__content">
+            <!-- <ul class="plan__tabs">
+              
+
+              <li>
+                <button class="tab--active">101,63 кв. м</button>
+              </li>
+
+              <li>
+                <button>104,5 кв. м</button>
+              </li>
+
+              <li>
+                <button>119,83 кв. м</button>
+              </li>
+
+              <li>
+                <button>121 кв. м</button>
+              </li>
+
+              <li>
+                <button>121,5 кв. м</button>
+              </li>
+
+              <li>
+                <button>122,53 кв. м</button>
+              </li>
+            </ul> -->
+
+            <div class="plan__map">
+              <img class="background" src="./src/assets/img/plan.webp" alt="" />
+
+              <aside class="plan__popup popup">
+                <img src="./src/assets/img/plan_popup.webp" alt="" />
+
+                <div class="popup__content">
+                  <p>Выберите участок и дом на интерактивном генплане</p>
+
+                  <button class="primary-button">Открыть генплан</button>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="plus" class="plus">
+        <div class="plus__container container">
+          <div class="plus__header">
+            <h3>Дом с участком можно приобрести в ипотеку</h3>
+
+            <p>
+              Поможем подобрать подходящий способ покупки и рассчитать ежемесячный платёж на
+              выбранный дом с участком.
+            </p>
+
+            <button class="primary-button open-form">Оставить заявку</button>
+          </div>
+
+          <div class="plus__content">
+            <aside class="plus__card card">
+              <h4>Семейная ипотека</h4>
+
+              <p>
+                Льготная программа для семей, позволяющая приобрести дом с участком на выгодных
+                условиях.
+              </p>
+            </aside>
+
+            <aside class="plus__card card">
+              <h4>Эскроу-счета</h4>
+
+              <p>
+                Безопасный способ расчёта, при котором деньги хранятся на специальном счёте до
+                выполнения условий сделки.
+              </p>
+            </aside>
+
+            <img src="./src/assets/img/plus_1.webp" alt="" />
+
+            <aside class="plus__card card">
+              <h4>Сельская ипотека</h4>
+
+              <p>
+                Ипотечная программа с пониженной ставкой для покупки или строительства жилья в
+                сельской местности.
+              </p>
+            </aside>
+
+            <aside class="plus__card card">
+              <h4>Рассрочка</h4>
+
+              <p>
+                Возможность оплачивать стоимость дома и участка частями по согласованному графику.
+              </p>
+            </aside>
+
+            <img src="./src/assets/img/plus_2.webp" alt="" />
+
+            <aside class="plus__card card">
+              <h4>Материнский капитал</h4>
+
+              <p>
+                Материнский капитал можно использовать для оплаты части стоимости дома и земельного
+                участка.
+              </p>
+            </aside>
+
+            <aside class="plus__card card">
+              <h4>Наличный расчёт</h4>
+
+              <p>
+                Покупка дома с участком за собственные средства без оформления кредитных программ.
+              </p>
+            </aside>
+          </div>
+
+          <div class="plus__footer">
+            <div class="plus__info">
+              <h4>Остались вопросы? Мы готовы на них ответить</h4>
+
+              <p>
+                Оставьте заявку, и мы расскажем о доступных участках, проектах домов, стоимости
+                строительства и вариантах покупки в коттеджном посёлке «Для Своих»
+              </p>
+            </div>
+
+            <form action="" class="plus__form">
+              <input type="text" />
+
+              <input type="tel" />
+
+              <button class="primary-button">Заказать звонок</button>
+
+              <div class="checkbox-wrap">
+                <label class="checkbox">
+                  <input type="checkbox" />
+                  <span class="checkmark"></span>
+                </label>
+
+                <p>
+                  Я принимаю условия пользовательского соглашения и даю согласие на обработку
+                  персональных данных, и с публичной офертой.
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="characteristics">
+        <div class="characteristics__container container">
+          <div class="characteristics__header">
+            <h3>Всё необходимое для комфортной загородной жизни</h3>
+
+            <p>
+              В посёлке «Для Своих» предусмотрено всё для спокойной и комфортной жизни за городом:
+              безопасная территория, места для отдыха и прогулок, семейная инфраструктура и
+              благоустроенное пространство для жизни рядом с Владимиром
+            </p>
+          </div>
+
+          <div class="characteristics__content">
+            <aside class="card">
+              <div class="card__content">
+                <h4>Отдых</h4>
+
+                <ol>
+                  <li>Спортивные площадки</li>
+
+                  <li>Прогулочные зоны</li>
+
+                  <li>Места для отдыха</li>
+
+                  <li>Общественные пространства</li>
+                </ol>
+              </div>
+
+              <img src="./src/assets/img/characteristics_1.webp" alt="" />
+            </aside>
+
+            <aside class="card">
+              <div class="card__content">
+                <h4>Безопасность</h4>
+
+                <ol>
+                  <li>Закрытая территория</li>
+
+                  <li>Охрана</li>
+
+                  <li>Освещение</li>
+
+                  <li>Видеонаблюдение</li>
+                </ol>
+              </div>
+
+              <img src="./src/assets/img/characteristics_2.webp" alt="" />
+            </aside>
+
+            <aside class="card">
+              <div class="card__content">
+                <h4>Для семьи</h4>
+
+                <ol>
+                  <li>Детские площадки</li>
+
+                  <li>Места для прогулок</li>
+
+                  <li>Школы и детские сады поблизости</li>
+                </ol>
+              </div>
+
+              <img src="./src/assets/img/characteristics_3.webp" alt="" />
+            </aside>
+
+            <aside class="card">
+              <div class="card__content">
+                <h4>Комфорт</h4>
+
+                <ol>
+                  <li>Дороги</li>
+
+                  <li>Коммуникации</li>
+
+                  <li>Интернет</li>
+
+                  <li>Сервисная компания</li>
+
+                  <li>Обслуживание территории</li>
+                </ol>
+              </div>
+
+              <img src="./src/assets/img/characteristics_4.webp" alt="" />
+            </aside>
+          </div>
+
+          <div class="characteristics__footer">
+            <button class="primary-button open-form">Заказать звонок</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="photos">
+        <div class="photos__container container">
+          <div class="photos__header">
+            <h3>Жизнь за городом такой, какой вы её представляли</h3>
+
+            <p>
+              Настоящие фотографии домов, семей и атмосферы загородной жизни. Посмотрите, как
+              создаётся коттеджный посёлок «Для Своих»: от строительства современных домов до
+              благоустройства территории и повседневной жизни его жителей.
+            </p>
+          </div>
+
+          <div class="photos__content">
+            <div class="photos__wrap">
+              <img src="./src/assets/img/photos_1_1.webp" alt="" />
+
+              <img src="./src/assets/img/photos_1_2.webp" alt="" />
+
+              <img src="./src/assets/img/photos_1_3.webp" alt="" />
+            </div>
+
+            <div class="photos__wrap">
+              <img src="./src/assets/img/photos_2_1.webp" alt="" />
+
+              <img src="./src/assets/img/photos_2_2.webp" alt="" />
+
+              <img src="./src/assets/img/photos_2_3.webp" alt="" />
+            </div>
+
+            <div class="photos__wrap">
+              <img src="./src/assets/img/photos_3_1.webp" alt="" />
+
+              <img src="./src/assets/img/photos_3_2.webp" alt="" />
+
+              <img src="./src/assets/img/photos_3_3.webp" alt="" />
+            </div>
+
+            <div class="photos__wrap">
+              <img src="./src/assets/img/photos_4_1.webp" alt="" />
+
+              <img src="./src/assets/img/photos_4_2.webp" alt="" />
+
+              <img src="./src/assets/img/photos_4_3.webp" alt="" />
+            </div>
+          </div>
+
+          <div class="photos__footer">
+            <button class="primary-button open-form">Оставить заявку</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="steps">
+        <div class="steps__container container">
+          <div class="steps__header">
+            <h3>От выбора дома до получения ключей всего 5 шагов</h3>
+          </div>
+
+          <div class="steps__content">
+            <ol>
+              <li class="step">
+                <span class="number">01</span>
+
+                <div class="step__content">
+                  <h4>Консультация</h4>
+
+                  <p>Рассказываете о пожеланиях и бюджете.</p>
+                </div>
+
+                <p class="time">от 2 часов</p>
+
+                <div class="step__img">
+                  <img src="./src/assets/img/step_1.webp" alt="" />
+                </div>
+              </li>
+
+              <li class="step">
+                <span class="number">02</span>
+
+                <div class="step__content">
+                  <h4>Выбор дома и участка</h4>
+
+                  <p>Подбираем проект и расположение в посёлке.</p>
+                </div>
+
+                <p class="time">от 1 дня</p>
+
+                <div class="step__img">
+                  <img src="./src/assets/img/step_2.webp" alt="" />
+                </div>
+              </li>
+
+              <li class="step">
+                <span class="number">03</span>
+
+                <div class="step__content">
+                  <h4>Расчёт и договор</h4>
+
+                  <p>Фиксируем стоимость, комплектацию и сроки.</p>
+                </div>
+
+                <p class="time">от 3 недель</p>
+
+                <div class="step__img">
+                  <img src="./src/assets/img/step_3.webp" alt="" />
+                </div>
+              </li>
+
+              <li class="step">
+                <span class="number">04</span>
+
+                <div class="step__content">
+                  <h4>Строительство</h4>
+
+                  <p>Строим дом и информируем о ходе работ.</p>
+                </div>
+
+                <p class="time">от 4 месяцев</p>
+                <div class="step__img">
+                  <img src="./src/assets/img/step_4.webp" alt="" />
+                </div>
+              </li>
+
+              <li class="step">
+                <span class="number">05</span>
+
+                <div class="step__content">
+                  <h4>Получение ключей</h4>
+
+                  <p>Передаём готовый дом и необходимые документы.</p>
+                </div>
+
+                <p class="time">от 30 минут</p>
+
+                <div class="step__img">
+                  <img src="./src/assets/img/step_5.webp" alt="" />
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <div class="steps__footer">
+            <aside class="steps__info">
+              <div class="steps__info-wrap">
+                <img src="./src/assets/img/steps_profile.webp" alt="" />
+
+                <h4>
+                  Оставьте телефон — менеджер подробно расскажет о проектах, стоимости и условиях
+                  покупки
+                </h4>
+              </div>
+
+              <p>
+                Оставьте номер телефона, и наш менеджер подробно расскажет о доступных проектах
+                домов, стоимости участков, вариантах покупки и условиях строительства. Без
+                навязчивых продаж: ответим на вопросы, поможем разобраться в деталях и подберём
+                подходящий вариант для вашей семьи.
+              </p>
+            </aside>
+
+            <form action="" class="steps__form">
+              <p class="form-title">Ваш дом. Ваша земля. Ваша история.</p>
+
+              <input type="text" />
+
+              <input type="tel" />
+
+              <button class="primary-button">Заказать звонок</button>
+
+              <div class="checkbox-wrap">
+                <label class="checkbox">
+                  <input type="checkbox" />
+                  <span class="checkmark"></span>
+                </label>
+
+                <p>
+                  Я принимаю условия пользовательского соглашения и даю согласие на обработку
+                  персональных данных, и с публичной офертой.
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <div class="important">
+        <div class="important__container container">
+          <h1>
+            <span class="line">СТРОИМ КОТТЕДЖНЫЙ</span>
+            <span class="line"><strong>ПОСЁЛОК,</strong> ГДЕ КАЖДЫЙ ДОМ</span>
+            <span class="line">СТАНОВИТСЯ МЕСТОМ</span>
+            <span class="line"><strong>СЧАСТЛИВОЙ ЖИЗНИ</strong></span>
+          </h1>
+
+          <img class="important__decor-1" src="./src/assets/img/important_1.webp" alt="" />
+
+          <img class="important__decor-2" src="./src/assets/img/important_2.webp" alt="" />
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <img class="footer__decor" src="./src/assets/img/footer_decor.svg" alt="" />
+
+      <div class="footer__container container">
+        <div class="footer__wrap footer__wrap-top">
+          <div class="footer__block">
+            <img src="./src/assets/img/footer_logo.webp" alt="" />
+
+            <p>Создаём пространство, которое становится домом.</p>
+
+            <button class="primary-button open-form">Оставить заявку</button>
+          </div>
+
+          <div class="footer__block">
+            <p>Контакты</p>
+
+            <ul>
+              <li>600017, г. Владимир, ул. Сакко и Ванцетти, дом 50, каб. 23</li>
+
+              <li>+7 (4922) 52-99-77</li>
+
+              <li>info@elros.ru</li>
+
+              <li>ИНН: 784219856</li>
+            </ul>
+          </div>
+
+          <div class="footer__block">
+            <p>Меню</p>
+
+            <ul>
+              <li>
+                <a href="#catalog">Каталог домов</a>
+              </li>
+
+              <li>
+                <a href="#plan">О посёлке</a>
+              </li>
+
+              <li>
+                <a href="#plus">Способы оплаты</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer__block">
+            <p>Реквизиты</p>
+
+            <div class="footer__info">
+              <p>ООО «КОМПАНИЯ» 600035, г. Владимир,УЛИЦА 28-3</p>
+
+              <p>ИНН 5676456456747</p>
+
+              <p>КПП 453763567567</p>
+
+              <p>ОГРН 45674574577574</p>
+            </div>
+
+            <p class="footer__text">
+              Сайт носит исключительно информационный характер и не является публичной офертой.
+            </p>
+
+            <ul class="footer__links">
+              <!-- <li>
+                  <a href="">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="20"
+                      height="20"
+                      viewBox="0 0 20 20"
+                      fill="none"
+                    >
+                      <path
+                        d="M14.19 0H5.81C2.17 0 0 2.17 0 5.81V14.18C0 17.83 2.17 20 5.81 20H14.18C17.82 20 19.99 17.83 19.99 14.19V5.81C20 2.17 17.83 0 14.19 0ZM6.47 8.98C6.76 8.69 7.24 8.69 7.53 8.98L9.25 10.7V4.51C9.25 4.1 9.59 3.76 10 3.76C10.41 3.76 10.75 4.1 10.75 4.51V10.7L12.47 8.98C12.76 8.69 13.24 8.69 13.53 8.98C13.82 9.27 13.82 9.75 13.53 10.04L10.53 13.04C10.46 13.11 10.38 13.16 10.29 13.2C10.2 13.24 10.1 13.26 10 13.26C9.9 13.26 9.81 13.24 9.71 13.2C9.62 13.16 9.54 13.11 9.47 13.04L6.47 10.04C6.18 9.75 6.18 9.28 6.47 8.98ZM16.24 15.22C14.23 15.89 12.12 16.23 10 16.23C7.88 16.23 5.77 15.89 3.76 15.22C3.37 15.09 3.16 14.66 3.29 14.27C3.42 13.88 3.84 13.66 4.24 13.8C7.96 15.04 12.05 15.04 15.77 13.8C16.16 13.67 16.59 13.88 16.72 14.27C16.84 14.67 16.63 15.09 16.24 15.22Z"
+                        fill="white"
+                      />
+                    </svg>
+
+                    Скачать презентацию
+                  </a>
+                </li> -->
+
+              <li>
+                <a href="">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                  >
+                    <g clip-path="url(#clip0_482_6418)">
+                      <path d="M0 0H24V24H0V0Z" fill="white" />
+                      <path
+                        d="M12.5189 9.00549C11.4441 9.45259 9.29614 10.3778 6.07491 11.7812C5.55188 11.9892 5.27788 12.1927 5.25291 12.3916C5.21072 12.7279 5.63188 12.8604 6.20536 13.0407L6.21698 13.0444C6.29149 13.0677 6.36817 13.092 6.44701 13.1175C7.0112 13.3009 7.7701 13.5156 8.16465 13.5241C8.52252 13.5318 8.92194 13.3843 9.36291 13.0814C12.3726 11.0497 13.9262 10.0229 14.0238 10.0008C14.0926 9.98514 14.1879 9.96549 14.2525 10.0229C14.3172 10.0804 14.3108 10.1891 14.3039 10.2183C14.2622 10.3961 12.6092 11.9329 11.7538 12.7282L11.7467 12.7348C11.4837 12.9792 11.2976 13.1524 11.2592 13.1921C11.1727 13.2821 11.0843 13.3673 10.9995 13.4491C10.4754 13.9543 10.0823 14.3332 11.0213 14.952C11.4712 15.2485 11.8316 15.4939 12.1908 15.7386L12.1938 15.7405C12.5871 16.0084 12.9796 16.2757 13.4872 16.6084C13.6165 16.6931 13.7401 16.7813 13.8604 16.867C14.3182 17.1934 14.7295 17.4866 15.2377 17.4398C15.5329 17.4127 15.8379 17.1351 15.9928 16.307C16.3588 14.3501 17.0784 10.1101 17.2447 8.36281C17.2592 8.20972 17.2409 8.01385 17.2262 7.92781C17.2115 7.84188 17.1807 7.71927 17.0689 7.62859C16.9366 7.52117 16.7322 7.49852 16.6408 7.50007C16.2252 7.50743 15.5875 7.72914 12.5189 9.00549Z"
+                        fill="#363636"
+                      />
+                    </g>
+                    <defs>
+                      <clipPath id="clip0_482_6418">
+                        <rect width="24" height="24" rx="12" fill="white" />
+                      </clipPath>
+                    </defs>
+                  </svg>
+                </a>
+              </li>
+
+              <li>
+                <a href="">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                  >
+                    <g clip-path="url(#clip0_482_6422)">
+                      <mask
+                        id="mask0_482_6422"
+                        style="mask-type: luminance"
+                        maskUnits="userSpaceOnUse"
+                        x="0"
+                        y="0"
+                        width="24"
+                        height="25"
+                      >
+                        <path d="M23.7617 0H0.117554V24.1194H23.7617V0Z" fill="white" />
+                      </mask>
+                      <g mask="url(#mask0_482_6422)">
+                        <path
+                          d="M1.77961 1.69546C0.117554 3.39092 0.117554 6.11972 0.117554 11.5773V12.5421C0.117554 17.9997 0.117554 20.7285 1.77961 22.424C3.44166 24.1194 6.11669 24.1194 11.4667 24.1194H12.4125C17.7626 24.1194 20.4376 24.1194 22.0997 22.424C23.7617 20.7285 23.7617 17.9997 23.7617 12.5421V11.5773C23.7617 6.11972 23.7617 3.39092 22.0997 1.69546C20.4376 0 17.7626 0 12.4125 0H11.4667C6.11669 0 3.44166 0 1.77961 1.69546ZM4.10755 7.33637C4.23561 13.6074 7.30933 17.3761 12.6982 17.3761H13.0037V13.7883C14.9839 13.9893 16.4812 15.4666 17.0822 17.3761H19.8802C19.1117 14.5219 17.092 12.9441 15.831 12.3411C17.092 11.5975 18.8654 9.7885 19.289 7.33637H16.7472C16.1955 9.32623 14.5603 11.1352 13.0037 11.306V7.33637H10.4618V14.2908C8.88559 13.8888 6.89558 11.9392 6.80691 7.33637H4.10755Z"
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          fill="white"
+                        />
+                      </g>
+                    </g>
+                    <defs>
+                      <clipPath id="clip0_482_6422">
+                        <rect width="24" height="24" fill="white" />
+                      </clipPath>
+                    </defs>
+                  </svg>
+                </a>
+              </li>
+
+              <li>
+                <a href="">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                  >
+                    <g clip-path="url(#clip0_482_6429)">
+                      <path
+                        d="M11.9874 3.72461C11.9874 3.72461 19.5055 3.72464 21.3702 4.22852C21.8776 4.3578 22.3418 4.62014 22.714 4.98828C23.0862 5.35642 23.3535 5.81739 23.4884 6.32324C24.0004 8.1433 24.0001 11.9834 24.0001 11.9834C24.0001 12.0198 23.9978 15.8567 23.4874 17.6855C23.3475 18.1886 23.0783 18.6464 22.7072 19.0137C22.3361 19.3809 21.8756 19.6455 21.3712 19.7803C19.5051 20.2762 11.9874 20.2764 11.9874 20.2764C11.9705 20.2764 4.48421 20.2755 2.63 19.7793C2.12595 19.6402 1.66537 19.375 1.29211 19.0088C0.918833 18.6425 0.644858 18.187 0.496216 17.6855C0.00257042 15.8567 0.000133189 12.0198 0.00012207 11.9834C0.00012207 11.9834 8.0924e-05 8.1433 0.495239 6.32324C0.638944 5.81908 0.91109 5.36034 1.28528 4.99316C1.65946 4.62601 2.12323 4.36265 2.63 4.22852C4.48424 3.72514 11.9705 3.72461 11.9874 3.72461ZM9.51868 15.5176L15.7247 12.001L9.51868 8.4834V15.5176Z"
+                        fill="white"
+                      />
+                    </g>
+                    <defs>
+                      <clipPath id="clip0_482_6429">
+                        <rect width="24" height="24" fill="white" />
+                      </clipPath>
+                    </defs>
+                  </svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__wrap footer__wrap-bottom">
+          <div class="footer__block">
+            <ul>
+              <li>
+                <a href="">Политика cookie</a>
+              </li>
+
+              <li>
+                <a href="">Политика конфиденциальности</a>
+              </li>
+
+              <li>
+                <a href="">Политика обработки персональных данных</a>
+              </li>
+
+              <li>
+                <a href="">Пользовательское соглашение</a>
+              </li>
+            </ul>
+
+            <p>© 2026 ДЛЯ СВОИХ. Все права защищены.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <aside class="modal">
+      <div class="modal__container">
+        <div class="modal__gallery">
+          <div class="swiper swiper__slider">
+            <div class="swiper-wrapper"></div>
+          </div>
+
+          <div class="swiper swiper__gallery">
+            <div class="swiper-wrapper"></div>
+          </div>
+        </div>
+
+        <div class="modal__content">
+          <h3 class="modal-name">Семейный Дом</h3>
+
+          <h5 class="price modal-price">от 9 999 999 руб.</h5>
+
+          <div class="modal__info">
+            <ul class="modal-info-list"></ul>
+
+            <button class="primary-button open-form">Оставить заявку</button>
+          </div>
+
+          <h5>Описание</h5>
+
+          <p class="description modal-description"></p>
+
+          <div class="modal__plan">
+            <div class="modal__plan-wrap">
+              <h5>План дома</h5>
+              <ul class="modal-plan-list"></ul>
+            </div>
+
+            <div class="modal__plan-img">
+              <div class="modal-plan-img"></div>
+
+              <button class="modal-plan-open">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                >
+                  <path
+                    d="M12 2C6.49 2 2 6.49 2 12C2 17.51 6.49 22 12 22C17.51 22 22 17.51 22 12C22 6.49 17.51 2 12 2ZM16 12.75H12.75V16C12.75 16.41 12.41 16.75 12 16.75C11.59 16.75 11.25 16.41 11.25 16V12.75H8C7.59 12.75 7.25 12.41 7.25 12C7.25 11.59 7.59 11.25 8 11.25H11.25V8C11.25 7.59 11.59 7.25 12 7.25C12.41 7.25 12.75 7.59 12.75 8V11.25H16C16.41 11.25 16.75 11.59 16.75 12C16.75 12.41 16.41 12.75 16 12.75Z"
+                    fill="white"
+                  />
+                </svg>
+                Показать
+              </button>
+            </div>
+          </div>
+
+          <div class="modal__plus"></div>
+
+          <div class="modal__feedback">
+            <div class="profile">
+              <img src="./src/assets/img/modal__feedback.webp" alt="" />
+              <div class="profile__info">
+                <p>Сергей Волков</p>
+
+                <span>Менеджер</span>
+              </div>
+            </div>
+
+            <button class="primary-button open-form">Связаться с менеджером</button>
+          </div>
+        </div>
+
+        <button class="modal-close">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="42"
+            height="42"
+            viewBox="0 0 42 42"
+            fill="none"
+          >
+            <path
+              d="M21 3.5C11.3575 3.5 3.5 11.3575 3.5 21C3.5 30.6425 11.3575 38.5 21 38.5C30.6425 38.5 38.5 30.6425 38.5 21C38.5 11.3575 30.6425 3.5 21 3.5ZM26.88 25.025C27.3875 25.5325 27.3875 26.3725 26.88 26.88C26.6175 27.1425 26.285 27.265 25.9525 27.265C25.62 27.265 25.2875 27.1425 25.025 26.88L21 22.855L16.975 26.88C16.7125 27.1425 16.38 27.265 16.0475 27.265C15.715 27.265 15.3825 27.1425 15.12 26.88C14.6125 26.3725 14.6125 25.5325 15.12 25.025L19.145 21L15.12 16.975C14.6125 16.4675 14.6125 15.6275 15.12 15.12C15.6275 14.6125 16.4675 14.6125 16.975 15.12L21 19.145L25.025 15.12C25.5325 14.6125 26.3725 14.6125 26.88 15.12C27.3875 15.6275 27.3875 16.4675 26.88 16.975L22.855 21L26.88 25.025Z"
+              fill="#100E09"
+            />
+          </svg>
+
+          Закрыть окно
+        </button>
+      </div>
+    </aside>
+
+    <aside class="modal-form">
+      <div class="modal__container">
+        <img src="./src/assets/img/modal-form.webp" alt="" />
+        <button class="modal-close">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+          >
+            <path
+              d="M12 2C6.49 2 2 6.49 2 12C2 17.51 6.49 22 12 22C17.51 22 22 17.51 22 12C22 6.49 17.51 2 12 2ZM15.36 14.3C15.65 14.59 15.65 15.07 15.36 15.36C15.21 15.51 15.02 15.58 14.83 15.58C14.64 15.58 14.45 15.51 14.3 15.36L12 13.06L9.7 15.36C9.55 15.51 9.36 15.58 9.17 15.58C8.98 15.58 8.79 15.51 8.64 15.36C8.35 15.07 8.35 14.59 8.64 14.3L10.94 12L8.64 9.7C8.35 9.41 8.35 8.93 8.64 8.64C8.93 8.35 9.41 8.35 9.7 8.64L12 10.94L14.3 8.64C14.59 8.35 15.07 8.35 15.36 8.64C15.65 8.93 15.65 9.41 15.36 9.7L13.06 12L15.36 14.3Z"
+              fill="#100E09"
+            />
+          </svg>
+        </button>
+
+        <form action="" class="steps__form">
+          <h3>Свяжемся с вами</h3>
+          <p class="form-text">
+            Наш специалист свяжется с вами, и поможет подобрать подходящее решение
+          </p>
+
+          <input type="text" />
+
+          <input type="tel" />
+
+          <div class="checkbox-wrap">
+            <label class="checkbox">
+              <input type="checkbox" />
+              <span class="checkmark"></span>
+            </label>
+
+            <p>
+              Я принимаю условия пользовательского соглашения и даю согласие на обработку
+              персональных данных, и с публичной офертой.
+            </p>
+          </div>
+
+          <button class="primary-button">Заказать звонок</button>
+        </form>
+      </div>
+    </aside>
+
+    <aside class="popup-send">
+      <div class="popup__container">
+        <button class="modal-close">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+          >
+            <path
+              d="M12 2C6.49 2 2 6.49 2 12C2 17.51 6.49 22 12 22C17.51 22 22 17.51 22 12C22 6.49 17.51 2 12 2ZM15.36 14.3C15.65 14.59 15.65 15.07 15.36 15.36C15.21 15.51 15.02 15.58 14.83 15.58C14.64 15.58 14.45 15.51 14.3 15.36L12 13.06L9.7 15.36C9.55 15.51 9.36 15.58 9.17 15.58C8.98 15.58 8.79 15.51 8.64 15.36C8.35 15.07 8.35 14.59 8.64 14.3L10.94 12L8.64 9.7C8.35 9.41 8.35 8.93 8.64 8.64C8.93 8.35 9.41 8.35 9.7 8.64L12 10.94L14.3 8.64C14.59 8.35 15.07 8.35 15.36 8.64C15.65 8.93 15.65 9.41 15.36 9.7L13.06 12L15.36 14.3Z"
+              fill="#100E09"
+            />
+          </svg>
+        </button>
+
+        <div class="img">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="42"
+            height="42"
+            viewBox="0 0 42 42"
+            fill="none"
+          >
+            <path
+              d="M21 3.5C11.3575 3.5 3.5 11.3575 3.5 21C3.5 30.6425 11.3575 38.5 21 38.5C30.6425 38.5 38.5 30.6425 38.5 21C38.5 11.3575 30.6425 3.5 21 3.5ZM29.365 16.975L19.4425 26.8975C19.1975 27.1425 18.865 27.2825 18.515 27.2825C18.165 27.2825 17.8325 27.1425 17.5875 26.8975L12.635 21.945C12.1275 21.4375 12.1275 20.5975 12.635 20.09C13.1425 19.5825 13.9825 19.5825 14.49 20.09L18.515 24.115L27.51 15.12C28.0175 14.6125 28.8575 14.6125 29.365 15.12C29.8725 15.6275 29.8725 16.45 29.365 16.975Z"
+              fill="white"
+            />
+          </svg>
+        </div>
+
+        <h4>Ваша заявка отправлена</h4>
+
+        <p>Наш специалист свяжется с вами, и поможет подобрать подходящее решение</p>
+
+        <button class="secondary-button">Вернуться на главную</button>
+      </div>
+    </aside>
+
+    <aside class="popup-cookie">
+      <div class="popup__container">
+        <p>
+          Мы используем файлы cookie для улучшения качества обслуживания. Продолжая использовать
+          сайт, вы соглашаетесь на обработку файлов cookie в соответствии с
+          <a href="">Политикой обработки персональных данных</a>
+          . Вы можете запретить сохранение cookie в настройках своего браузера.
+        </p>
+
+        <button class="secondary-button">Хорошо</button>
+      </div>
+    </aside>
+
+    <aside class="overlay"></aside>
+  </body>
+</html>

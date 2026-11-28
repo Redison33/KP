@@ -1,0 +1,140 @@
+@mixin container {
+  max-width: 1820px;
+  margin: 0 auto;
+
+  @media (max-width: 1920px) {
+    margin: 0 50px;
+  }
+
+  @media (max-width: 1400px) {
+    margin: 0 40px;
+  }
+  @media (max-width: 1000px) {
+    margin: 0 20px;
+  }
+}
+
+@mixin base-button {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 24px 40px;
+  border-radius: 8px;
+  color: #fff;
+  font-size: var(--fz-button);
+  font-style: normal;
+  font-weight: $weight-medium;
+  line-height: 100%;
+  transition:
+    color 0.3s ease-in-out,
+    background-color 0.3s ease-in-out;
+
+  @media (max-width: 1000px) {
+    padding: 20px 38px;
+    border-radius: 6px;
+  }
+}
+
+@mixin primary-button {
+  @include base-button;
+  color: #fff;
+  background-color: #00cf1f;
+  &:hover {
+    background-color: #009e18;
+  }
+
+  &:active {
+    background-color: #006d10;
+  }
+}
+
+@mixin secondary-button {
+  @include base-button;
+  color: #fff;
+  background-color: #100e09;
+  &:hover {
+    background-color: #363636;
+  }
+
+  &:active {
+    background-color: #0b0a06;
+  }
+}
+
+@mixin base-input {
+  padding: 16px 20px;
+  background-color: #f5f5f5;
+  border-radius: 6px;
+  border: 1px solid #f5f5f5;
+  color: #565656;
+  font-size: var(--fz-button);
+  font-style: normal;
+  font-weight: $weight-medium;
+  line-height: 100%;
+  transition:
+    color 0.3s ease-in-out,
+    border-color 0.3s ease-in-out;
+
+  &:focus {
+    color: #565656;
+    border-color: #565656;
+    outline: none;
+  }
+}
+
+@mixin base-checkbox {
+  display: block;
+  position: relative;
+  height: 30px;
+  padding-left: 30px;
+  cursor: pointer;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+
+  input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+  }
+
+  .checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 32px;
+    width: 32px;
+    border: 1px solid #100e09;
+    border-radius: 4px;
+
+    &::after {
+      content: '';
+      position: absolute;
+      display: none;
+      left: 9px;
+      top: 5px;
+      width: 12px;
+      height: 16px;
+      border: solid #100e09;
+      border-width: 0 3px 3px 0;
+      -webkit-transform: rotate(45deg);
+      -ms-transform: rotate(45deg);
+      transform: rotate(45deg);
+    }
+  }
+
+  // &:hover input ~ .checkmark {
+  //   background-color: aqua;
+  // }
+
+  & input:checked ~ .checkmark {
+    // background-color: $actions-background-secondary;
+  }
+
+  & input:checked ~ .checkmark:after {
+    display: block;
+  }
+}
