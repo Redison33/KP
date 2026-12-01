@@ -771,6 +771,10 @@ input:not(input[type='checkbox']) {
       right: 0;
     }
   }
+
+  &--active {
+    display: block;
+  }
 }
 
 .popup-cookie {

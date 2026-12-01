@@ -9,8 +9,17 @@
     <link rel="stylesheet" href="./src/libs/swiper-bundle.min.css" />
     <link rel="stylesheet" href="./src/style/general/style-general.css" />
     <link rel="stylesheet" href="./src/style/index/style-index.css" />
+    <script defer src="./src/libs/imask.js"></script>
     <script defer src="./src/libs/fancybox.umd.js"></script>
     <script defer src="./src/libs/swiper-bundle.min.js"></script>
+    <script
+      src="./src/script/site-form.js"
+      data-crm-url="https://crm.dlya-svoih.ru/api/v1/leads/"
+      *
+      data-crm-key="КЛЮЧ_ДЛЯ_ФОРМ"
+      data-metrika-id="12345678"
+      defer
+    ></script>
     <script type="module" defer src="./src/script/main.js"></script>
     <script type="module" defer src="./src/script/index.js"></script>
   </head>
@@ -274,7 +283,7 @@
               <img class="card__img" src="./src/assets/img/catalog/catalog_101_1.webp" alt="" />
 
               <div class="card__content">
-                <h4>Дом 101 кв.м</h4>
+                <h4>Дом 101.61 кв.м</h4>
 
                 <ul>
                   <li>
@@ -299,7 +308,7 @@
                 <div class="card__wrap">
                   <button class="primary-button open-modal" data-info="101">Подробнее</button>
 
-                  <p>от 9 999 999 руб.</p>
+                  <!--<p>от 9 999 999 руб.</p>-->
                 </div>
               </div>
             </article>
@@ -333,7 +342,7 @@
                 <div class="card__wrap">
                   <button class="primary-button open-modal" data-info="104.5">Подробнее</button>
 
-                  <p>от 9 999 999 руб.</p>
+                  <!--<p>от 9 999 999 руб.</p>-->
                 </div>
               </div>
             </article>
@@ -367,7 +376,7 @@
                 <div class="card__wrap">
                   <button class="primary-button open-modal" data-info="119.83">Подробнее</button>
 
-                  <p>от 9 999 999 руб.</p>
+                  <!--<p>от 9 999 999 руб.</p>-->
                 </div>
               </div>
             </article>
@@ -401,7 +410,7 @@
                 <div class="card__wrap">
                   <button class="primary-button open-modal" data-info="121.5">Подробнее</button>
 
-                  <p>от 9 999 999 руб.</p>
+                  <!--<p>от 9 999 999 руб.</p>-->
                 </div>
               </div>
             </article>
@@ -435,7 +444,7 @@
                 <div class="card__wrap">
                   <button class="primary-button open-modal" data-info="121">Подробнее</button>
 
-                  <p>от 9 999 999 руб.</p>
+                  <!--<p>от 9 999 999 руб.</p>-->
                 </div>
               </div>
             </article>
@@ -469,7 +478,7 @@
                 <div class="card__wrap">
                   <button class="primary-button open-modal" data-info="122.53">Подробнее</button>
 
-                  <p>от 9 999 999 руб.</p>
+                  <!--<p>от 9 999 999 руб.</p>-->
                 </div>
               </div>
             </article>
@@ -518,16 +527,16 @@
               </article>
             </div>
 
-            <form class="catalog__form">
-              <input type="text" />
+            <form class="catalog__form" data-crm-form="Каталог домов">
+              <input type="text" name="name" placeholder="Имя Фамилия" required />
 
-              <input type="tel" />
+              <input type="tel" name="phone" placeholder="+7 (000) 000-00-00" required />
 
               <button class="primary-button">Заказать звонок</button>
 
               <div class="checkbox-wrap">
                 <label class="checkbox">
-                  <input type="checkbox" />
+                  <input type="checkbox" name="consent" required />
                   <span class="checkmark"></span>
                 </label>
 
@@ -536,6 +545,13 @@
                   персональных данных, и с публичной офертой.
                 </p>
               </div>
+
+              <input
+                name="website"
+                tabindex="-1"
+                autocomplete="off"
+                style="position: absolute; left: -9999px"
+              />
             </form>
           </div>
         </div>
@@ -678,16 +694,20 @@
               </p>
             </div>
 
-            <form action="" class="plus__form">
-              <input type="text" />
+            <form
+              action=""
+              class="plus__form"
+              data-crm-form="Дом с участком можно приобрести в ипотеку"
+            >
+              <input type="text" name="name" placeholder="Имя Фамилия" required />
 
-              <input type="tel" />
+              <input type="tel" name="phone" placeholder="+7 (000) 000-00-00" required />
 
               <button class="primary-button">Заказать звонок</button>
 
               <div class="checkbox-wrap">
                 <label class="checkbox">
-                  <input type="checkbox" />
+                  <input type="checkbox" name="consent" required />
                   <span class="checkmark"></span>
                 </label>
 
@@ -696,6 +716,13 @@
                   персональных данных, и с публичной офертой.
                 </p>
               </div>
+
+              <input
+                name="website"
+                tabindex="-1"
+                autocomplete="off"
+                style="position: absolute; left: -9999px"
+              />
             </form>
           </div>
         </div>
@@ -895,10 +922,6 @@
                 </div>
 
                 <p class="time">от 3 недель</p>
-
-                <div class="step__img">
-                  <img src="./src/assets/img/step_3.webp" alt="" />
-                </div>
               </li>
 
               <li class="step">
@@ -953,18 +976,22 @@
               </p>
             </aside>
 
-            <form action="" class="steps__form">
+            <form
+              action=""
+              class="steps__form"
+              data-crm-form="От выбора дома до получения ключей всего 5 шагов"
+            >
               <p class="form-title">Ваш дом. Ваша земля. Ваша история.</p>
 
-              <input type="text" />
+              <input type="text" name="name" placeholder="Имя Фамилия" required />
 
-              <input type="tel" />
+              <input type="tel" name="phone" placeholder="+7 (000) 000-00-00" required />
 
               <button class="primary-button">Заказать звонок</button>
 
               <div class="checkbox-wrap">
                 <label class="checkbox">
-                  <input type="checkbox" />
+                  <input type="checkbox" name="consent" required />
                   <span class="checkmark"></span>
                 </label>
 
@@ -972,6 +999,13 @@
                   Я принимаю условия пользовательского соглашения и даю согласие на обработку
                   персональных данных, и с публичной офертой.
                 </p>
+
+                <input
+                  name="website"
+                  tabindex="-1"
+                  autocomplete="off"
+                  style="position: absolute; left: -9999px"
+                />
               </div>
             </form>
           </div>
@@ -1208,7 +1242,7 @@
         <div class="modal__content">
           <h3 class="modal-name">Семейный Дом</h3>
 
-          <h5 class="price modal-price">от 9 999 999 руб.</h5>
+          <h5 class="price modal-price"></h5>
 
           <div class="modal__info">
             <ul class="modal-info-list"></ul>
@@ -1247,7 +1281,77 @@
             </div>
           </div>
 
-          <div class="modal__plus"></div>
+          <div class="modal__plus">
+            <div class="card">
+              <div class="card__header">
+                <img src="./src/assets/img/modal_plus_on.svg" alt="" />
+                <h6>Семейная ипотека</h6>
+              </div>
+
+              <p>
+                Льготная программа для семей, позволяющая приобрести дом с участком на выгодных
+                условиях.
+              </p>
+            </div>
+
+            <div class="card">
+              <div class="card__header">
+                <img src="./src/assets/img/modal_plus_on.svg" alt="" />
+                <h6>Эскроу-счета</h6>
+              </div>
+
+              <p>
+                Безопасный способ расчёта, при котором деньги хранятся на специальном счёте до
+                выполнения условий сделки.
+              </p>
+            </div>
+
+            <div class="card">
+              <div class="card__header">
+                <img src="./src/assets/img/modal_plus_on.svg" alt="" />
+                <h6>Рассрочка</h6>
+              </div>
+
+              <p>
+                Возможность оплачивать стоимость дома и участка частями по согласованному графику.
+              </p>
+            </div>
+
+            <div class="card">
+              <div class="card__header">
+                <img src="./src/assets/img/modal_plus_on.svg" alt="" />
+                <h6>Материнский капитал</h6>
+              </div>
+
+              <p>
+                Материнский капитал можно использовать для оплаты части стоимости дома и земельного
+                участка.
+              </p>
+            </div>
+
+            <div class="card">
+              <div class="card__header">
+                <img src="./src/assets/img/modal_plus_on.svg" alt="" />
+                <h6>Наличный расчёт</h6>
+              </div>
+
+              <p>
+                Покупка дома с участком за собственные средства без оформления кредитных программ.
+              </p>
+            </div>
+
+            <div class="card">
+              <div class="card__header">
+                <img src="./src/assets/img/modal_plus_off.svg" alt="" />
+                <h6>Сельская ипотека</h6>
+              </div>
+
+              <p>
+                Ипотечная программа с пониженной ставкой для покупки или строительства жилья в
+                сельской местности.
+              </p>
+            </div>
+          </div>
 
           <div class="modal__feedback">
             <div class="profile">
@@ -1300,19 +1404,19 @@
           </svg>
         </button>
 
-        <form action="" class="steps__form">
+        <form action="" class="steps__form" data-crm-form="Модальное окно">
           <h3>Свяжемся с вами</h3>
           <p class="form-text">
             Наш специалист свяжется с вами, и поможет подобрать подходящее решение
           </p>
 
-          <input type="text" />
+          <input type="text" name="name" placeholder="Имя Фамилия" required />
 
-          <input type="tel" />
+          <input type="tel" name="phone" placeholder="+7 (000) 000-00-00" required />
 
           <div class="checkbox-wrap">
             <label class="checkbox">
-              <input type="checkbox" />
+              <input type="checkbox" name="consent" required />
               <span class="checkmark"></span>
             </label>
 
@@ -1323,6 +1427,13 @@
           </div>
 
           <button class="primary-button">Заказать звонок</button>
+
+          <input
+            name="website"
+            tabindex="-1"
+            autocomplete="off"
+            style="position: absolute; left: -9999px"
+          />
         </form>
       </div>
     </aside>

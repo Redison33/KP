@@ -74,7 +74,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const modalPlanList = modal.querySelector('.modal-plan-list');
   const modalPlanImg = modal.querySelector('.modal-plan-img');
   const modalPlanOpen = modal.querySelector('.modal-plan-open');
-  const modalPlus = modal.querySelector('.modal__plus');
+  // const modalPlus = modal.querySelector('.modal__plus');
 
   const sliderWrapper = modal.querySelector('.swiper__slider .swiper-wrapper');
 
@@ -89,8 +89,8 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     modalName.textContent = house.name;
-    modalPrice.textContent = `от ${house.price} руб.`;
-    modalDescription.textContent = house.description;
+    // modalPrice.textContent = `от ${house.price} руб.`;
+    modalDescription.innerHTML = house.description;
 
     modalInfoList.innerHTML = `
     <li>
@@ -170,23 +170,23 @@ document.addEventListener('DOMContentLoaded', () => {
       );
     };
 
-    modalPlus.innerHTML = house.plus
-      .map(
-        (item) => `
-    <div class="card">
-      <div class="card__header">
-        <img
-          src="./src/assets/img/modal_plus_${item.flag ? 'on' : 'off'}.svg"
-          alt=""
-        >
-        <h6>${item.name}</h6>
-      </div>
+    //   modalPlus.innerHTML = house.plus
+    //     .map(
+    //       (item) => `
+    //   <div class="card">
+    //     <div class="card__header">
+    //       <img
+    //         src="./src/assets/img/modal_plus_${item.flag ? 'on' : 'off'}.svg"
+    //         alt=""
+    //       >
+    //       <h6>${item.name}</h6>
+    //     </div>
 
-      <p>${item.description}</p>
-    </div>
-  `,
-      )
-      .join('');
+    //     <p>${item.description}</p>
+    //   </div>
+    // `,
+    //     )
+    //     .join('');
 
     modal.classList.add('modal--active');
     document.querySelector('.overlay').style.display = 'block';
@@ -209,5 +209,24 @@ document.addEventListener('DOMContentLoaded', () => {
     modal.classList.remove('modal--active');
     document.querySelector('.overlay').removeAttribute('style');
     document.body.removeAttribute('style');
+  });
+
+  document
+    .querySelector('.popup-send')
+    .querySelector('.modal-close')
+    .addEventListener('click', () => {
+      document.querySelector('.popup-send').classList.remove('popup-send--active');
+    });
+
+  document.querySelectorAll('input[type="tel"]').forEach((input) => {
+    var mask = IMask(input, {
+      mask: '+{7} (000) 000-00-00',
+    });
+
+    input.addEventListener('blur', function () {
+      if (!mask.masked.isComplete) {
+        mask.value = '';
+      }
+    });
   });
 });
