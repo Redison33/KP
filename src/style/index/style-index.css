@@ -100,17 +100,33 @@
   padding-bottom: 60px;
 }
 .hero__container .hero__banner {
-  display: flex;
-  flex-direction: column;
-  align-items: start;
-  height: 880px;
   position: relative;
-  padding: 62px 60px;
+  height: 880px;
   border-radius: 12px;
   background: url("../../assets/img/hero_bg.webp");
   margin-bottom: 120px;
+  overflow: hidden;
 }
-.hero__container .hero__banner .hero__tag {
+.hero__container .hero__banner .hero__decor {
+  z-index: 1;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.63) 0%, rgba(0, 0, 0, 0) 100%);
+}
+.hero__container .hero__banner .hero__content {
+  height: 100%;
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  position: relative;
+  padding: 62px 60px;
+}
+.hero__container .hero__banner .hero__content .hero__tag {
   display: inline-block;
   padding: 8px 12px;
   border-radius: 60px;
@@ -122,12 +138,12 @@
   line-height: 100%;
   margin-bottom: 14px;
 }
-.hero__container .hero__banner h2 {
+.hero__container .hero__banner .hero__content h2 {
   color: #fff;
   max-width: 900px;
   margin-bottom: 24px;
 }
-.hero__container .hero__banner p {
+.hero__container .hero__banner .hero__content p {
   max-width: 900px;
   color: #fff;
   font-size: var(--fz-body-lg);
@@ -136,13 +152,18 @@
   line-height: 115%;
   margin-bottom: 60px;
 }
-.hero__container .hero__banner .hero__links {
+.hero__container .hero__banner .hero__content .hero__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.hero__container .hero__banner .hero__content .hero__links {
   margin-top: auto;
   display: flex;
   gap: 20px;
   align-items: center;
 }
-.hero__container .hero__banner .hero__links li a {
+.hero__container .hero__banner .hero__content .hero__links li a {
   position: relative;
   color: #fff;
   font-size: var(--fz-caption-lg);
@@ -150,13 +171,13 @@
   font-weight: 600;
   line-height: 100%;
 }
-.hero__container .hero__banner .hero__links li span {
+.hero__container .hero__banner .hero__content .hero__links li span {
   display: block;
   height: 20px;
   width: 1px;
   background-color: #fff;
 }
-.hero__container .hero__banner .hero__links li:not(:first-child) a::after {
+.hero__container .hero__banner .hero__content .hero__links li:not(:first-child) a::after {
   content: "";
   position: absolute;
   left: 0;
@@ -167,10 +188,10 @@
   transform: scale(0);
   transition: transform 0.3s ease-in-out;
 }
-.hero__container .hero__banner .hero__links li:not(:first-child) a:hover::after {
+.hero__container .hero__banner .hero__content .hero__links li:not(:first-child) a:hover::after {
   transform: scale(1);
 }
-.hero__container .hero__banner .hero__popup {
+.hero__container .hero__banner .hero__content .hero__popup {
   display: flex;
   width: 260px;
   height: 374px;
@@ -181,7 +202,7 @@
   overflow: hidden;
   box-shadow: 0 82px 23px 0 rgba(0, 0, 0, 0), 0 53px 21px 0 rgba(0, 0, 0, 0.01), 0 30px 18px 0 rgba(0, 0, 0, 0.05), 0 13px 13px 0 rgba(0, 0, 0, 0.09), 0 3px 7px 0 rgba(0, 0, 0, 0.1);
 }
-.hero__container .hero__banner .hero__popup video {
+.hero__container .hero__banner .hero__content .hero__popup video {
   position: absolute;
   z-index: 1;
   top: 0;
@@ -189,19 +210,26 @@
   right: 0;
   bottom: 0;
 }
-.hero__container .hero__banner .hero__popup button {
+.hero__container .hero__banner .hero__content .hero__popup h6 {
+  z-index: 10;
+  position: absolute;
+  top: 11px;
+  left: 16px;
+  color: #fff;
+}
+.hero__container .hero__banner .hero__content .hero__popup button {
   z-index: 10;
   position: absolute;
   top: 8px;
   right: 8px;
 }
-.hero__container .hero__banner .hero__popup-content {
+.hero__container .hero__banner .hero__content .hero__popup-content {
   position: relative;
   z-index: 10;
   margin-top: auto;
   padding: 16px;
 }
-.hero__container .hero__banner .hero__popup-content p {
+.hero__container .hero__banner .hero__content .hero__popup-content p {
   color: #fff;
   text-align: center;
   font-size: var(--fz-body-sm);
@@ -210,7 +238,7 @@
   line-height: 105%;
   margin-bottom: 16px;
 }
-.hero__container .hero__banner .hero__popup-content a {
+.hero__container .hero__banner .hero__content .hero__popup-content a {
   display: flex;
   width: 100%;
   justify-content: center;
@@ -224,7 +252,7 @@
   line-height: 100%;
   transition: background-color 0.3s ease-in-out;
 }
-.hero__container .hero__banner .hero__popup-content a:hover {
+.hero__container .hero__banner .hero__content .hero__popup-content a:hover {
   background-color: #f5f5f5;
 }
 .hero__container .hero__cards {
@@ -937,24 +965,25 @@
   }
   .hero__container .hero__banner {
     height: 670px;
-    padding: 62px 60px;
-    background: url("../../assets/img/hero_bg.webp");
     background-size: cover;
     margin-bottom: 64px;
   }
-  .hero__container .hero__banner h2 {
+  .hero__container .hero__banner .hero__content {
+    padding: 62px 60px;
+  }
+  .hero__container .hero__banner .hero__content h2 {
     color: #fff;
     max-width: 900px;
     margin-bottom: 24px;
   }
-  .hero__container .hero__banner p {
+  .hero__container .hero__banner .hero__content p {
     max-width: 900px;
     margin-bottom: 32px;
   }
-  .hero__container .hero__banner .hero__links {
+  .hero__container .hero__banner .hero__content .hero__links {
     gap: 12px;
   }
-  .hero__container .hero__banner .hero__popup {
+  .hero__container .hero__banner .hero__content .hero__popup {
     width: 260px;
     height: 374px;
     right: 60px;
@@ -1245,24 +1274,25 @@
   }
   .hero__container .hero__banner {
     height: 600px;
-    padding: 62px 60px;
-    background: url("../../assets/img/hero_bg.webp");
     background-size: cover;
     margin-bottom: 64px;
   }
-  .hero__container .hero__banner h2 {
+  .hero__container .hero__banner .hero__content {
+    padding: 62px 60px;
+  }
+  .hero__container .hero__banner .hero__content h2 {
     color: #fff;
     max-width: 900px;
     margin-bottom: 24px;
   }
-  .hero__container .hero__banner p {
+  .hero__container .hero__banner .hero__content p {
     max-width: 900px;
     margin-bottom: 32px;
   }
-  .hero__container .hero__banner .hero__links {
+  .hero__container .hero__banner .hero__content .hero__links {
     gap: 12px;
   }
-  .hero__container .hero__banner .hero__popup {
+  .hero__container .hero__banner .hero__content .hero__popup {
     display: none;
   }
   .hero__container .hero__cards {
@@ -1578,38 +1608,40 @@
   }
   .hero__container .hero__banner {
     height: 580px;
-    padding: 40px 20px;
     margin-bottom: 64px;
     background-position: bottom right -130px;
   }
-  .hero__container .hero__banner .hero__tag {
+  .hero__container .hero__banner .hero__content {
+    padding: 40px 20px;
+  }
+  .hero__container .hero__banner .hero__content .hero__tag {
     font-size: var(--fz-body-macro);
     padding: 4px 8px;
     margin-bottom: 20px;
   }
-  .hero__container .hero__banner h2 {
+  .hero__container .hero__banner .hero__content h2 {
     margin-bottom: 20px;
     font-weight: 600;
     max-width: 405px;
   }
-  .hero__container .hero__banner p {
+  .hero__container .hero__banner .hero__content p {
     font-size: var(--fz-body-mini);
     max-width: 405px;
     margin-bottom: 32px;
     font-weight: 400;
   }
-  .hero__container .hero__banner .hero__links {
+  .hero__container .hero__banner .hero__content .hero__links {
     gap: 8px;
   }
-  .hero__container .hero__banner .hero__links li a {
+  .hero__container .hero__banner .hero__content .hero__links li a {
     display: block;
     font-size: var(--fz-caption-sm);
     font-weight: 400;
   }
-  .hero__container .hero__banner .hero__links li a img {
+  .hero__container .hero__banner .hero__content .hero__links li a img {
     width: 34px;
   }
-  .hero__container .hero__banner .hero__popup {
+  .hero__container .hero__banner .hero__content .hero__popup {
     display: none;
   }
   .hero__container .hero__cards {
@@ -2078,35 +2110,38 @@
     bottom: -40px;
   }
 }
-@media (max-width: 1000px) {
+@media (max-width: 570px) {
   .hero {
     padding-top: 16px;
     padding-bottom: 32px;
   }
   .hero__container .hero__banner {
     height: 580px;
-    padding: 40px 10px;
     margin-bottom: 64px;
     background-position: bottom center;
   }
-  .hero__container .hero__banner h2 {
+  .hero__container .hero__banner .hero__content {
+    padding: 40px 10px;
+  }
+  .hero__container .hero__banner .hero__content h2 {
     text-align: center;
   }
-  .hero__container .hero__banner p {
+  .hero__container .hero__banner .hero__content p {
     text-align: center;
   }
-  .hero__container .hero__banner a {
+  .hero__container .hero__banner .hero__content .hero__buttons a,
+  .hero__container .hero__banner .hero__content .hero__buttons button {
     width: 100%;
   }
-  .hero__container .hero__banner .hero__links {
+  .hero__container .hero__banner .hero__content .hero__links {
     gap: 8px;
   }
-  .hero__container .hero__banner .hero__links li a {
+  .hero__container .hero__banner .hero__content .hero__links li a {
     display: block;
     font-size: var(--fz-caption-sm);
     font-weight: 400;
   }
-  .hero__container .hero__banner .hero__links li a img {
+  .hero__container .hero__banner .hero__content .hero__links li a img {
     width: 34px;
   }
   .catalog__container .catalog__footer {

@@ -1,40 +1,46 @@
-@media (max-width: 1000px) {
+@media (max-width: 570px) {
   .hero {
     padding-top: 16px;
     padding-bottom: 32px;
     &__container {
       .hero__banner {
         height: 580px;
-        padding: 40px 10px;
         margin-bottom: 64px;
         background-position: bottom center;
 
-        .hero__tag {
-        }
+        .hero__content {
+          padding: 40px 10px;
 
-        h2 {
-          text-align: center;
-        }
+          .hero__tag {
+          }
 
-        p {
-          text-align: center;
-        }
+          h2 {
+            text-align: center;
+          }
 
-        a {
-          width: 100%;
-        }
+          p {
+            text-align: center;
+          }
 
-        .hero__links {
-          gap: 8px;
+          .hero__buttons {
+            a,
+            button {
+              width: 100%;
+            }
+          }
 
-          li {
-            a {
-              display: block;
-              font-size: var(--fz-caption-sm);
-              font-weight: $weight-regular;
+          .hero__links {
+            gap: 8px;
 
-              img {
-                width: 34px;
+            li {
+              a {
+                display: block;
+                font-size: var(--fz-caption-sm);
+                font-weight: $weight-regular;
+
+                img {
+                  width: 34px;
+                }
               }
             }
           }

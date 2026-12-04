@@ -5,54 +5,56 @@
     &__container {
       .hero__banner {
         height: 670px;
-        padding: 62px 60px;
-        background: url('../../assets/img/hero_bg.webp');
         background-size: cover;
         margin-bottom: 64px;
 
-        .hero__tag {
-        }
+        .hero__content {
+          padding: 62px 60px;
 
-        h2 {
-          color: #fff;
-          max-width: 900px;
-          margin-bottom: 24px;
-        }
-
-        p {
-          max-width: 900px;
-          margin-bottom: 32px;
-        }
-
-        .hero__links {
-          gap: 12px;
-
-          li {
-            a {
-            }
-
-            span {
-            }
-          }
-        }
-
-        .hero__popup {
-          width: 260px;
-          height: 374px;
-          right: 60px;
-          bottom: 62px;
-
-          img {
+          .hero__tag {
           }
 
-          button {
+          h2 {
+            color: #fff;
+            max-width: 900px;
+            margin-bottom: 24px;
           }
 
-          &-content {
-            p {
+          p {
+            max-width: 900px;
+            margin-bottom: 32px;
+          }
+
+          .hero__links {
+            gap: 12px;
+
+            li {
+              a {
+              }
+
+              span {
+              }
+            }
+          }
+
+          .hero__popup {
+            width: 260px;
+            height: 374px;
+            right: 60px;
+            bottom: 62px;
+
+            img {
             }
 
-            a {
+            button {
+            }
+
+            &-content {
+              p {
+              }
+
+              a {
+              }
             }
           }
         }
@@ -531,42 +533,42 @@
     &__container {
       .hero__banner {
         height: 600px;
-        padding: 62px 60px;
-        background: url('../../assets/img/hero_bg.webp');
         background-size: cover;
         margin-bottom: 64px;
 
-        .hero__tag {
-        }
+        .hero__content {
+          padding: 62px 60px;
+          .hero__tag {
+          }
 
-        h2 {
-          color: #fff;
-          max-width: 900px;
-          margin-bottom: 24px;
-        }
+          h2 {
+            color: #fff;
+            max-width: 900px;
+            margin-bottom: 24px;
+          }
 
-        p {
-          max-width: 900px;
-          margin-bottom: 32px;
-        }
+          p {
+            max-width: 900px;
+            margin-bottom: 32px;
+          }
 
-        .hero__links {
-          gap: 12px;
+          .hero__links {
+            gap: 12px;
 
-          li {
-            a {
-            }
+            li {
+              a {
+              }
 
-            span {
+              span {
+              }
             }
           }
-        }
 
-        .hero__popup {
-          display: none;
+          .hero__popup {
+            display: none;
+          }
         }
       }
-
       .hero__cards {
         display: grid;
         grid-template-columns: repeat(4, 1fr);

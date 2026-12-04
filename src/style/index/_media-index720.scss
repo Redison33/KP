@@ -5,50 +5,52 @@
     &__container {
       .hero__banner {
         height: 580px;
-        padding: 40px 20px;
         margin-bottom: 64px;
         background-position: bottom right -130px;
 
-        .hero__tag {
-          font-size: var(--fz-body-macro);
-          padding: 4px 8px;
-          margin-bottom: 20px;
-        }
+        .hero__content {
+          padding: 40px 20px;
+          .hero__tag {
+            font-size: var(--fz-body-macro);
+            padding: 4px 8px;
+            margin-bottom: 20px;
+          }
 
-        h2 {
-          margin-bottom: 20px;
-          font-weight: $weight-semibold;
-          max-width: 405px;
-        }
+          h2 {
+            margin-bottom: 20px;
+            font-weight: $weight-semibold;
+            max-width: 405px;
+          }
 
-        p {
-          font-size: var(--fz-body-mini);
-          max-width: 405px;
-          margin-bottom: 32px;
-          font-weight: $weight-regular;
-        }
+          p {
+            font-size: var(--fz-body-mini);
+            max-width: 405px;
+            margin-bottom: 32px;
+            font-weight: $weight-regular;
+          }
 
-        .hero__links {
-          gap: 8px;
+          .hero__links {
+            gap: 8px;
 
-          li {
-            a {
-              display: block;
-              font-size: var(--fz-caption-sm);
-              font-weight: $weight-regular;
+            li {
+              a {
+                display: block;
+                font-size: var(--fz-caption-sm);
+                font-weight: $weight-regular;
 
-              img {
-                width: 34px;
+                img {
+                  width: 34px;
+                }
+              }
+
+              span {
               }
             }
-
-            span {
-            }
           }
-        }
 
-        .hero__popup {
-          display: none;
+          .hero__popup {
+            display: none;
+          }
         }
       }
 
